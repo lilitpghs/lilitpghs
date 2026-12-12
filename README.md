@@ -1,5 +1,5 @@
 <!-- ───────────── HEADER BANNER ───────────── -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=200&section=header&text=Hi,%20I'm%20Lilit&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20·%20Netherlands&descAlignY=58&descSize=18" width="100%" alt="Hi, I'm Lilit"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=200&section=header&text=Hi,%20I'm%20Lilit&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=&descAlignY=58&descSize=18" width="100%" alt="Hi, I'm Lilit"/>
 
 <!-- ───────────── TYPING LINE ───────────── -->
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## About me
 
-I'm a data analyst based in the Netherlands. I started my career in fraud analytics, digging through large-scale transaction and behavioral data to work out which activity didn't belong. That's where I found the part of this job I enjoy most: spotting a pattern in the data, checking that it's real and explaining it so the team actually does something different the next week.
+I'm a data & project analyst based in the Netherlands. I started my career in fraud analytics, digging through large-scale transaction and behavioral data to work out which activity didn't belong. That's where I found the part of this job I enjoy most: spotting a pattern in the data, checking that it's real and explaining it so the team actually does something different the next week.
 
 AI is part of how I work, in two ways. I build machine-learning models when a problem needs one: fraud detection, root-cause analysis, text analysis of patents. And I use AI assistants like Claude Code to explore data and write code faster, while checking every number myself before it reaches a stakeholder. I also like automating the repetitive parts of the job, like daily reporting, so the team can spend its time on the questions that matter.
 
